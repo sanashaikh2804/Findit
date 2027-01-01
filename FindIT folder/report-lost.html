@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Lost - FindIt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">FindIt.</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="lost.html">Lost Items</a>
+        <a href="found.html">Found Items</a>
+        <a href="report-lost.html">Report Lost</a>
+        <a href="report-found.html">Report Found</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<div class="form-container">
+
+    <h2>Report a Lost Item</h2>
+
+    <form action="#" method="get">
+
+        <label>Student Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Item Name</label>
+        <input type="text" placeholder="Enter item name" required>
+
+        <label>Category</label>
+        <select required>
+            <option value="">Select Category</option>
+            <option>Electronics</option>
+            <option>Bags</option>
+            <option>Stationery</option>
+            <option>Accessories</option>
+            <option>Keys</option>
+            <option>Other</option>
+        </select>
+
+        <label>Date Lost</label>
+        <input type="date" required>
+
+        <label>Location Lost</label>
+        <input type="text" placeholder="Enter location" required>
+
+        <label>Item Description</label>
+        <textarea placeholder="Describe your item"></textarea>
+
+        <label>Contact Number</label>
+        <input type="tel" placeholder="Enter contact number" required>
+
+        <label>Upload Item Image</label>
+        <input type="file" accept="image/*">
+
+        <button type="submit" class="btn">
+            Submit Lost Report
+        </button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 FindIt | Lost & Found Portal</p>
+</footer>
+
+</body>
+</html>
